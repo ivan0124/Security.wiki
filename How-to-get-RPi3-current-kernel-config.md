@@ -23,6 +23,9 @@ Step7(in PC):
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 
-Step8(in PC):
+Step8(in PC), build code:
+* $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -jX zImage modules dtbs
+
+Step9(in PC):
 * make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- modules_install INSTALL_MOD_PATH=~/RPi3/sd_card
 * scripts/mkknlimg arch/arm/boot/zImage ~/RPi3/sd_card/boot/kernel.img

@@ -3,7 +3,7 @@
 
 Step0:
 * $sudo apt-get install  libncurses5 libncurses5-dev
-* git clone --depth=1 git://github.com/raspberrypi/linux.git -b rpi-4.4.y
+* git clone --depth=1 git://github.com/ivan0124/linux.git -b rpi-4.4.y
 
 Step1 (**in RPi3**):
 * `$sudo modprobe configs`

@@ -68,3 +68,6 @@ Step13(in RPi3):
 * sudo cp -rf ./sd_card/lib/firmware/ /lib
 * sudo cp -rf ./sd_card/lib/modules/ /lib
 * sudo cp -rf ./sd_card/boot/* /boot
+
+Step14(in RPi3):
+* edit `/boot/config.txt`  -> dtparam=spi=on

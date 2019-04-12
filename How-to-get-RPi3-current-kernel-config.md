@@ -9,6 +9,11 @@ Go to `./linux`
 * cp ../RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch ./
 * patch -p1 < RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch
 
+Enable RPi3 SSH
+* sudo raspi-config
+
+   -> Advanced Option -> SSH
+
 Step1 (**in RPi3**):
 * `$sudo modprobe configs`
 

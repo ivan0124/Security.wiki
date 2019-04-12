@@ -31,3 +31,6 @@ Step9(in PC):
 * scripts/mkknlimg arch/arm/boot/zImage ~/RPi3/sd_card/boot/kernel.img
 * cp arch/arm/boot/dts/*.dtb ~/RPi3/sd_card/boot/
 * cp arch/arm/boot/dts/overlays/*.dtb* ~/RPi3/sd_card/boot/overlays
+
+Step10(in PC):
+* tar cvzf sd_carg.tgz ./sd_card/

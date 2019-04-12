@@ -22,3 +22,6 @@ Step6(in PC):
 Step7(in PC):
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+
+Step8(in PC):
+* scripts/mkknlimg arch/arm/boot/zImage ~/RPi3/sd_card/boot/kernel.img

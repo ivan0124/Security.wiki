@@ -1,3 +1,6 @@
+Step0:
+* $sudo apt-get install  libncurses5 libncurses5-dev
+
 Step1 (**in RPi3**):
 * `$sudo modprobe configs`
 

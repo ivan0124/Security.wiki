@@ -33,4 +33,4 @@ Step9(in PC):
 * cp arch/arm/boot/dts/overlays/*.dtb* ~/RPi3/sd_card/boot/overlays
 
 Step10(in PC):
-* tar cvzf sd_carg.tgz ./sd_card/
+* tar cvzf sd_card.tgz ./sd_card/

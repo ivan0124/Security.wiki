@@ -34,3 +34,9 @@ Step9(in PC):
 
 Step10(in PC):
 * tar cvzf sd_card.tgz ./sd_card/
+
+Step11(in RPi3)
+* chmod a+w /home/pi 
+
+Step12(in PC):
+* scp ./sd_card.tgz pi@10.1.112.15:/home/ivan

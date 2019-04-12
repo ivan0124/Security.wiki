@@ -1,8 +1,14 @@
-Step1:
+Step1 (**in RPi3**):
 * `$sudo modprobe configs`
 
-Step2:
+Step2(**in RPi3**):
 * you should then find `/proc/config.gz` 
 
-Step3 (RPi3 IP=`10.1.112.15`, PC folder=`~/RPi3/linux`):
+Step3(**in PC**):
+* go to PC folder: `~/RPi3/linux`
+
+Step4 (**in PC**, RPi3 IP=`10.1.112.15`):
 * scp pi@10.1.112.15:/proc/config.gz ./
+
+Step5:
+* zcat ./config.gz > .config

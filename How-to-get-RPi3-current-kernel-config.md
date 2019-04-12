@@ -5,7 +5,7 @@ Step0:
 * $sudo apt-get install  libncurses5 libncurses5-dev
 * git clone --depth=1 git://github.com/ivan0124/linux.git -b rpi-4.4.y
 
-Go to ./linux
+Go to `./linux`
 * patch -p1 < RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch
 
 Step1 (**in RPi3**):

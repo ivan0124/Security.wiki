@@ -18,3 +18,7 @@ Step5(in PC):
 
 Step6(in PC):
 * $KERNEL=kernel7
+
+Step7(in PC):
+* $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
+* $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig

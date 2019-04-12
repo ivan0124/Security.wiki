@@ -1,3 +1,6 @@
+* Username: pi
+* Password: raspberry
+
 Step0:
 * $sudo apt-get install  libncurses5 libncurses5-dev
 
@@ -39,4 +42,4 @@ Step11(in RPi3)
 * chmod a+w /home/pi 
 
 Step12(in PC):
-* scp ./sd_card.tgz pi@10.1.112.15:/home/ivan
+* scp ./sd_card.tgz pi@10.1.112.15:/home/pi

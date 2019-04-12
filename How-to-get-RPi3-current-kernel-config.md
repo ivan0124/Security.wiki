@@ -8,7 +8,10 @@ Step3(**in PC**):
 * go to PC folder: `~/RPi3/linux`
 
 Step4 (**in PC**, RPi3 IP=`10.1.112.15`):
-* scp pi@10.1.112.15:/proc/config.gz ./
+* $scp pi@10.1.112.15:/proc/config.gz ./
 
-Step5:
-* zcat ./config.gz > .config
+Step5(in PC):
+* $zcat ./config.gz > .config
+
+Step6(in PC):
+* $KERNEL=kernel7

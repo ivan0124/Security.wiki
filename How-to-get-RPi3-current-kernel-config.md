@@ -43,3 +43,10 @@ Step11(in RPi3)
 
 Step12(in PC):
 * scp ./sd_card.tgz pi@10.1.112.15:/home/pi
+
+Step13(in RPi3):
+* tar xvzf ./sd_card.tgz
+* sudo rm -rf /lib/firmware
+* sudo rm -rf /lib/modules
+* sudo cp -rf ./sd_card/lib/firmware/ /lib
+* sudo cp -rf ./sd_card/lib/modules/ /lib

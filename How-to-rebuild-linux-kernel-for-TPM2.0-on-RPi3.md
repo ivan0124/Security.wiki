@@ -25,3 +25,6 @@ Step3: rebuild kernel and modules
 
 Step4: pack all necessary files to sd_card folder and pack as `sd_card.tgz`
 * $pack.sh
+
+Step4: copy `sd_card.tgz` and `RPi3_install.sh` to the RPi3(IP=10.1.112.15)
+* $scp ./sd_card.tgz RPi3_install.sh pi@10.1.112.15:/home/pi

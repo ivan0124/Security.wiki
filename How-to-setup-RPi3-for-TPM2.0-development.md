@@ -1,4 +1,4 @@
-Step0: Mouse and Keyboard Settings
+Step0: Mouse and Keyboard Settings (Press Desktop left/upper Raspberry icon)
 <pre>
    Preferences [Enter] →
 

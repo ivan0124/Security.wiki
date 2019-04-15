@@ -4,4 +4,5 @@ Step0: setup environment and get base image
 * $wget https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-01-10/2017-01-11-raspbian-jessie.zip
 
 Step1: patch for TPM2.0
+* $cd linux
 * $config.sh

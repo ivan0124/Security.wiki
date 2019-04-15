@@ -14,3 +14,8 @@ Step1: Enable SSH
 
 Step2: enable `/home/pi` write permission for scp
 * chmod a+w /home/pi 
+
+Step3: in `/home/pi`, get new kernel and driver modules from PC
+
+Step4: in `/home/pi`, run script to install new kernel and driver modules
+* $RPi3_install.sh

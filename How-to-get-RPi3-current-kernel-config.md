@@ -48,10 +48,10 @@ Step8(in PC), build code:
 
 Step9(in PC):
 <pre>
-* make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- modules_install INSTALL_MOD_PATH=./sd_card
-* scripts/mkknlimg arch/arm/boot/zImage ./sd_card/boot/kernel7.img
-* cp arch/arm/boot/dts/*.dtb ./sd_card/boot/
-* cp arch/arm/boot/dts/overlays/*.dtb* ./sd_card/boot/overlays
+$make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- modules_install INSTALL_MOD_PATH=./sd_card
+$scripts/mkknlimg arch/arm/boot/zImage ./sd_card/boot/kernel7.img
+$cp arch/arm/boot/dts/*.dtb ./sd_card/boot/
+$cp arch/arm/boot/dts/overlays/*.dtb* ./sd_card/boot/overlays
 </pre>
 
 Step10(in PC):

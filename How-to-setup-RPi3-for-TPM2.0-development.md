@@ -23,3 +23,6 @@ Step4: in `/home/pi`, run script to install new kernel and driver modules
 * $RPi3_install.sh
 
 Step5: edit `/boot/config.txt` -> dtparam=spi=on
+
+Step6: reboot
+* $reboot

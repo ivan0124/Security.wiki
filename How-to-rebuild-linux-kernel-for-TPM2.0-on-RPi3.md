@@ -8,7 +8,7 @@ Step1: patch for TPM2.0
 * $cd linux
 * $config.sh
 
-Step2: set `.config`
+Step2: set kernel config -> `.config`
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 

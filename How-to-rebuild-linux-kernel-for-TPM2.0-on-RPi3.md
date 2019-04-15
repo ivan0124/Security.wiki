@@ -1,4 +1,4 @@
-Step0: setup environment and get base image
+Step0: setup environment and get base image (on Ubuntu16.04 PC)
 * $sudo apt-get install  libncurses5 libncurses5-dev
 * $git clone --depth=1 git://github.com/ivan0124/linux.git -b rpi-4.4.y
 * $wget https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-01-10/2017-01-11-raspbian-jessie.zip

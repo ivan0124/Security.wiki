@@ -27,7 +27,7 @@ Step5: edit `/boot/config.txt` -> dtparam=spi=on
 Step6: reboot
 * $reboot
 
-Step7: verify TPM2.0 is enabled
+Step7: check log to verify TPM2.0 is enabled
 * $ demsg | grep tpm
 <pre> 
 This message means TPM2.0 is enabled.

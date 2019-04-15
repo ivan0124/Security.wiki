@@ -26,3 +26,12 @@ Step5: edit `/boot/config.txt` -> dtparam=spi=on
 
 Step6: reboot
 * $reboot
+
+Step7: verify TPM2.0 is enabled
+* $ demsg | grep tpm
+<pre> 
+This message means TPM2.0 is enabled.
+[some tick value] tpm_spi_tis spi0.1: 2.0 TPM (device-id 0xB892, rev-id 16)
+[some tick value] tpm_spi_tis spi0.1: A TPM error (256) occurred continueselftest
+[some tick value] tpm_spi_tis spi0.1: Firmware has not started TPM
+</pre>

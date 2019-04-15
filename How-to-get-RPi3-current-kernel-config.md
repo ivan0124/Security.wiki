@@ -10,7 +10,7 @@ Go to `./linux`
 * patch -p1 < RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch
 
 Enable RPi3 SSH
-* sudo raspi-config
+* `sudo raspi-config`
 
    -> Advanced Option -> SSH
 

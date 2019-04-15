@@ -11,10 +11,13 @@ Step2: set `.config`
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
 
-* Device Drivers [Enter] →
-* Character devices [Enter] →
-* TPM Hardware Support [M] & [Enter] →
-* TPM Interface Specification 1.3 Interface TPM 2.0 FIFO Interface - native SPI
+  Device Drivers [Enter] →
+
+  Character devices [Enter] →
+
+  TPM Hardware Support [M] & [Enter] →
+
+  TPM Interface Specification 1.3 Interface TPM 2.0 FIFO Interface - native SPI
 [M]
 
 Step3: rebuild kernel and modules

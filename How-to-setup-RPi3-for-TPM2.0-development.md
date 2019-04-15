@@ -11,3 +11,6 @@ Step1: Enable SSH
 * `sudo raspi-config`
 
    -> Advanced Option -> SSH
+
+Step2: enable `/home/pi` write permission for scp
+* chmod a+w /home/pi 

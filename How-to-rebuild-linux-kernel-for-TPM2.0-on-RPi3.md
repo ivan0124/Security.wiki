@@ -22,3 +22,6 @@ Step2: set `.config`
 
 Step3: rebuild kernel and modules
 * $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j8 zImage modules dtbs
+
+Step4: pack all necessary files to sd_card folder and pack as `sd_card.tgz`
+* $pack.sh

@@ -6,7 +6,7 @@ Step0:
 * $git clone --depth=1 git://github.com/ivan0124/linux.git -b rpi-4.4.y
 * $wget https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-01-10/2017-01-11-raspbian-jessie.zip
 
-Go to `./linux`
+Go to `./linux` (config.sh)
 * cp ../RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch ./
 * patch -p1 < RPi_3_SPI_TPM_Driver_And_Automatic_Driver_Load.patch
 

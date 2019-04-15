@@ -6,3 +6,13 @@ Step0: setup environment and get base image
 Step1: patch for TPM2.0
 * $cd linux
 * $config.sh
+
+Step2: set `.config`
+* $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- olddefconfig
+* $ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+
+* Device Drivers [Enter] →
+* Character devices [Enter] →
+* TPM Hardware Support [M] & [Enter] →
+* TPM Interface Specification 1.3 Interface TPM 2.0 FIFO Interface - native SPI
+[M]

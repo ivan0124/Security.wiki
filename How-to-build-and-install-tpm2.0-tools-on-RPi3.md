@@ -20,3 +20,4 @@ Step5: add the following instruction in `/etc/rc.local` for auto running `resour
 * $ nohup sudo resourcemgr &
 
 Step6: verify by running instruction `tpm2_listpcrs`
+* $ tpm2_listpcrs

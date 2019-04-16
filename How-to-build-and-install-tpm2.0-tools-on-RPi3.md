@@ -2,9 +2,9 @@ Step0: in the `RPi3`, run this instruction to install tools and library
 * install TPM2.0-TSS -> [[How to build and install TPM2.0-TSS on RPi3]]
 
 Step1: clone source code from github
-*$ git clone https://github.com/ivan0124/tpm2-tools.git
-*$ cd tpm2-tools/
-*$ git checkout ee62e78
+* $ git clone https://github.com/ivan0124/tpm2-tools.git
+* $ cd tpm2-tools/
+* $ git checkout ee62e78
 
 Step2: config and generate Makefile
 * $ ./boostrap

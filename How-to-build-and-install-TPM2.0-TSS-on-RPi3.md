@@ -18,7 +18,8 @@ Step4: install binarys
 * sudo make install
 
 Step5: verify by running instruction `sudo ./resourcemgr/reresourcemgr`
-* <pre>
+* 
+<pre>
 Initializing device TCTI Interface
 Initializing Resource Manager
 maxActiveSessions = 64

@@ -15,3 +15,6 @@ Step3: build code
 
 Step4: install all binarys
 * $ sudo make install
+
+Step5: add the following instruction in `/etc/rc.local` for auto running `resourcemgr` when device boot
+* $ nohup sudo resourcemgr &

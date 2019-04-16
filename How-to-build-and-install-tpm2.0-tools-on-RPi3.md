@@ -11,7 +11,7 @@ Step2: config and generate Makefile
 * $ ./configure
 
 Step3: build code
-*$ make
+* $ make
 
 Step4: install all binarys
-*$ sudo make install
+* $ sudo make install

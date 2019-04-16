@@ -18,7 +18,7 @@ Step3: build code
 Step4: install binarys
 * sudo make install
 
-Step5: verify by running instruction `sudo ./resourcemgr/reresourcemgr`, then will see the result like the following 
+Step5: verify by running instruction `sudo ./resourcemgr/resourcemgr`, then will see the result like the following 
 <pre>
 Initializing device TCTI Interface
 Initializing Resource Manager

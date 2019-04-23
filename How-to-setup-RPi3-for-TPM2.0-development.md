@@ -35,3 +35,12 @@ This message means TPM2.0 is enabled.
 [some tick value] tpm_spi_tis spi0.1: A TPM error (256) occurred continueselftest
 [some tick value] tpm_spi_tis spi0.1: Firmware has not started TPM
 </pre>
+
+Step8: install TPM2.0-TSS
+* [[How to build and install TPM2.0-TSS on RPi3]]
+
+Step9: install tpm2.0-tools
+* [[How to build and install tpm2.0-tools on RPi3]]
+
+Step10: test via scripts
+* [[How to test TPM2.0 via scripts on RPi3]]

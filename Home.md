@@ -4,5 +4,6 @@
 * [[How to rebuild linux kernel for TPM2.0 on RPi3]]
 * [[How to build and install TPM2.0-TSS on RPi3]]
 * [[How to build and install tpm2.0-tools on RPi3]]
+* [[How to test TPM2.0 via scripts on RPi3]]
 
 

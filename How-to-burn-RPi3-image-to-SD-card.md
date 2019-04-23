@@ -1,4 +1,4 @@
-**Step0**: Download image
+**Step0**: Download RPi3 image
 * $wget https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-01-10/2017-01-11-raspbian-jessie.zip
 
 **Step1**: unzip file and burn image to SD card

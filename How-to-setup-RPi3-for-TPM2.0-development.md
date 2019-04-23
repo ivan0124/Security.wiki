@@ -1,4 +1,4 @@
-* Burn image to SD card
+**Step0**: Burn image to SD card
 * [[How to burn RPi3 image to SD card]]
 
 **Step0**: Mouse and Keyboard Settings (Press Desktop left/upper Raspberry icon)

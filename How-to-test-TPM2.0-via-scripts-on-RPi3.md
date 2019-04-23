@@ -14,8 +14,8 @@
 **Step4**: create RSA key on TPM2.0
 * $ [step2_RSA_Create_Keys.sh](https://github.com/ivan0124/Security/blob/master/IFX_TPM20_Test_scripts/usage_RSA_Enc_Dec/step2_RSA_Create_Keys.sh)
 
-Step5: encrypt with TPM2.0 RSA key
+**Step5**: encrypt with TPM2.0 RSA key
 * $ [step3_RSA_encrypt_files.sh](https://github.com/ivan0124/Security/blob/master/IFX_TPM20_Test_scripts/usage_RSA_Enc_Dec/step3_RSA_encrypt_files.sh)
 
-Step6: decrypt with TPM2.0 RSA key
+**Step6**: decrypt with TPM2.0 RSA key
 * $ [step4_RSA_decrypt_files.sh](https://github.com/ivan0124/Security/blob/master/IFX_TPM20_Test_scripts/usage_RSA_Enc_Dec/step4_RSA_decrypt_files.sh)

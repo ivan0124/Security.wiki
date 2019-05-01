@@ -1,4 +1,5 @@
 假設金鑰交換雙方為Alice、Bob，其有共用曲線參數（橢圓曲線E、階N、基點G）。 
+
 (ECC 密鑰產生請參考: [[ECC Key Theory Introduction]])
 
 1) Alice生成隨機整數a，計算A=a*G。 #生成Alice公開金鑰 (a: ECC Private Key, A: ECC Public Key)

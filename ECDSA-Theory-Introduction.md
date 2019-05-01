@@ -1,6 +1,6 @@
 假設金鑰交換雙方為Alice、Bob，其有共用曲線參數（橢圓曲線E、階N、基點G）。 
-1) Alice生成隨機整數a，計算A=a*G。 #生成Alice公開金鑰 (a: ECC Private Key, A: ECC Public Key)
-2) Bob生成隨機整數b，計算B=b*G。 #生產Bob公開金鑰 (b: ECC Private Key, B: ECC Public Key)
+1) Alice生成隨機整數a，計算A=a*G。 #生成Alice公開金鑰 (`a`: ECC Private Key, `A`: ECC Public Key)
+2) Bob生成隨機整數b，計算B=b*G。 #生產Bob公開金鑰 (`b`: ECC Private Key, `B`: ECC Public Key)
 3) Alice將A傳遞給Bob。A的傳遞可以公開，即攻擊者可以獲取A。
     由於橢圓曲線的離散對數問題是難題，所以攻擊者不可以通過A、G計算出a。
 4) Bob將B傳遞給Alice。同理，B的傳遞可以公開。
